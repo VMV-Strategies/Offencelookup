@@ -1,0 +1,755 @@
+{
+  "general": {
+    "search": {
+      "title": "Search authority — general framework",
+      "points": [
+        "Default rule: a search of a person, place or vehicle requires prior judicial authorization (a warrant) unless a recognized exception applies (Hunter v Southam; R v Collins).",
+        "Search warrant (CC s.487): a justice may issue a warrant where there are reasonable grounds to believe evidence of an offence is in a place.",
+        "Search without a warrant is lawful where: it is incident to a lawful arrest (common law — R v Caslake, limited to safety, preserving evidence, or discovering evidence connected to the arrest); the officer has valid consent; there are exigent circumstances (CC s.487.11 — obtaining a warrant is not practicable and grounds under s.487 exist); or the item is in plain view and its evidentiary nature is immediately apparent.",
+        "CDSA searches: s.11 provides a CDSA-specific warrant power, and s.11(7) permits a warrantless search in exigent circumstances where the grounds for a s.11 warrant exist.",
+        "Every search must be reasonable in its manner as well as its basis (Charter s.8) — no more intrusive than necessary."
+      ],
+      "sections": [
+        {
+          "statute": "ccc",
+          "section": "487"
+        },
+        {
+          "statute": "ccc",
+          "section": "487.11"
+        },
+        {
+          "statute": "cdsa",
+          "section": "11"
+        }
+      ],
+      "simple": "Police usually need a judge's permission (a warrant) to search someone's home, car, or belongings. There are a few times they don't need one -- like right after arresting someone (checking around them for safety), if someone says it's okay, if there's a true emergency, or if the evidence is just sitting out in plain view."
+    },
+    "arrest": {
+      "title": "Arrest authority — general framework",
+      "points": [
+        "CC s.495(1)(a): a peace officer may arrest without warrant a person who has committed an indictable offence, or who the officer believes on reasonable grounds has committed or is about to commit an indictable offence.",
+        "CC s.495(1)(b): a peace officer may arrest without warrant a person found committing a criminal offence (any offence, including summary/hybrid).",
+        "CC s.495(2): for a summary conviction, hybrid, or lower-level indictable offence, the officer should NOT arrest if the offence can be dealt with by appearance notice — public-interest grounds (identity, preserving evidence, preventing continuation/repetition of the offence, or the accused failing to attend court) must justify the arrest.",
+        "CC s.496: an appearance notice may be issued instead of arrest for these offences.",
+        "Reasonable grounds is an objective test: the officer's subjective belief must be justifiable from the standpoint of a reasonable person in the officer's position (R v Storrey).",
+        "Charter ss.9 and 10: the person must be informed promptly of the reason for arrest/detention and of the right to retain and instruct counsel without delay."
+      ],
+      "sections": [
+        {
+          "statute": "ccc",
+          "section": "495"
+        },
+        {
+          "statute": "ccc",
+          "section": "496"
+        },
+        {
+          "statute": "ccc",
+          "section": "497"
+        },
+        {
+          "statute": "ccc",
+          "section": "498"
+        },
+        {
+          "statute": "ccc",
+          "section": "499"
+        },
+        {
+          "statute": "ccc",
+          "section": "503"
+        }
+      ],
+      "simple": "For serious crimes, police can arrest someone right away without asking a judge first. For smaller crimes, police think about whether arresting is really needed, or whether they can just get the person's name and address and have them come to court later instead."
+    },
+    "seizure": {
+      "title": "Seizure authority — general framework",
+      "points": [
+        "CC s.489: a person executing a warrant, or who is otherwise lawfully present, may seize additional items (beyond what's named in the warrant) that they believe on reasonable grounds were obtained by, or used in, the commission of an offence, or that will afford evidence of an offence.",
+        "CC s.490: items seized must be brought before a justice or reported, and detention of seized property is subject to time limits and judicial authorization for continued detention.",
+        "Anything seized must be logged, continuity of exhibit handling maintained (chain of custody), and returned or dealt with according to s.490 unless forfeiture provisions apply.",
+        "CDSA seizures follow the same general principles, with the forfeiture regime under CDSA ss.16 and following."
+      ],
+      "sections": [
+        {
+          "statute": "ccc",
+          "section": "489"
+        },
+        {
+          "statute": "ccc",
+          "section": "490"
+        }
+      ],
+      "simple": "When police lawfully take something as evidence, they have to keep careful track of it (like a receipt trail), and eventually either give it back to the owner or ask a court to keep it for good, depending on what it is."
+    },
+    "youth": {
+      "title": "Extra steps required — the person is a young person (12–17) (YCJA)",
+      "points": [
+        "YCJA s.25: a young person has the right to retain and instruct counsel without delay at every stage, including before and during any statement.",
+        "YCJA s.26: if a young person is arrested and detained, a peace officer must, as soon as possible, give notice to a parent (orally or in writing) of the offence, the reason, and their right to counsel.",
+        "YCJA s.29: additional restrictions apply before a young person can be held for a bail hearing or released with conditions — detention must not be used as a substitute for appropriate child protection, mental health, or other social measures.",
+        "YCJA s.32/33: special appearance and release/detention review procedures apply — the young person must be brought before a youth justice court judge or justice, with expedited timelines.",
+        "The general CC arrest/search/seizure authorities above still apply — YCJA adds procedural protections on top, it does not remove the underlying CC/CDSA power."
+      ],
+      "sections": [
+        {
+          "statute": "ycja",
+          "section": "25"
+        },
+        {
+          "statute": "ycja",
+          "section": "26"
+        },
+        {
+          "statute": "ycja",
+          "section": "29"
+        },
+        {
+          "statute": "ycja",
+          "section": "32"
+        },
+        {
+          "statute": "ycja",
+          "section": "33"
+        }
+      ],
+      "simple": "When the person involved is 12 to 17 years old, there are extra rules to protect them -- like making sure they get a lawyer, telling their parents what's happening, and trying hard not to keep them in custody unless it's really necessary."
+    },
+    "privacy": {
+      "title": "Handling personal information you collect (Privacy Act)",
+      "points": [
+        "Privacy Act s.4: only collect personal information that relates directly to an operating program or activity (i.e., the investigation at hand) — don't collect more than the file needs.",
+        "Privacy Act s.8: personal information under police control generally cannot be disclosed without consent, except for listed purposes (e.g., for the purpose it was collected, for an investigation, under a subpoena/warrant, or to another law enforcement agency for an investigation).",
+        "This governs how YOUR service handles the information you gather — it does not itself authorize or restrict a search, arrest, or seizure."
+      ],
+      "sections": [
+        {
+          "statute": "privacy",
+          "section": "4"
+        },
+        {
+          "statute": "privacy",
+          "section": "8"
+        }
+      ],
+      "simple": "Police should only collect the personal information they actually need for the investigation, and they can't just share someone's personal information with anyone -- only for specific allowed reasons."
+    }
+  },
+  "offences": [
+    {
+      "id": "assault-basic",
+      "name": "Assault (basic)",
+      "statute": "ccc",
+      "section": "265",
+      "classification": "Hybrid",
+      "keywords": [
+        "assault",
+        "hit",
+        "punch",
+        "push",
+        "shove",
+        "slap",
+        "struck",
+        "grabbed",
+        "spit",
+        "spat",
+        "scuffle",
+        "fight",
+        "altercation"
+      ],
+      "elements": [
+        "Intentional application of force to another person, directly or indirectly, without their consent; OR",
+        "An attempt or threat, by act or gesture, to apply force, with the present ability (or apparent ability) to carry it out; OR",
+        "Accosting/impeding another person while openly carrying a weapon.",
+        "No consent (or consent vitiated by fraud/fear) — consent is a live issue to canvas.",
+        "Identify the accused as the person who applied/threatened the force."
+      ],
+      "arrest_authority": "s.265 is a hybrid offence. Arrest without warrant is available under s.495(1)(a) (treated as indictable until the Crown elects) or s.495(1)(b) if found committing. Apply the s.495(2) public-interest test before arresting rather than issuing an appearance notice — consider risk of continuation (e.g., domestic context), identity, and evidence preservation.",
+      "search_authority": "No standalone search power flows from the assault itself. Search incident to arrest may permit a safety/evidence search of the person and immediate surroundings. A weapon used in the assault, if not in plain view, generally requires a warrant (s.487) or falls under search-incident-to-arrest.",
+      "seizure_authority": "Any weapon, clothing with transfer evidence (blood/fibres), or object used to apply force may be seized under s.489 if reasonable grounds exist that it affords evidence of the offence.",
+      "simple_elements": "This means someone touched another person on purpose in a way that person didn't want -- like hitting, pushing, or grabbing them -- or made them think they were about to get hurt, like raising a fist. It still counts even if nobody actually got hurt.",
+      "simple_arrest": "Police can usually arrest right away, but for a smaller push or shove they might just write down the person's information and have them come to court later instead.",
+      "simple_search": "Police can't just search someone's house for this. They usually need a judge's permission (a warrant), unless it's an emergency or the person is already under arrest.",
+      "simple_seizure": "If something was used to hurt someone, police can take it and keep it safe as evidence."
+    },
+    {
+      "id": "assault-bh-weapon",
+      "name": "Assault with a weapon or causing bodily harm",
+      "statute": "ccc",
+      "section": "267",
+      "classification": "Hybrid",
+      "keywords": [
+        "assault with a weapon",
+        "bodily harm",
+        "injured",
+        "injury",
+        "knife",
+        "bat",
+        "bottle",
+        "weapon assault",
+        "beat up"
+      ],
+      "elements": [
+        "All elements of basic assault (s.265), AND",
+        "The accused carried, used, or threatened to use a weapon or imitation weapon; OR",
+        "The assault caused bodily harm (any hurt/injury interfering with health or comfort that is more than transient/trifling).",
+        "Causation between the act and the injury/weapon use.",
+        "Identify and, where possible, seize/photograph the weapon and document injuries (photos, medical attendance)."
+      ],
+      "arrest_authority": "Hybrid offence — same framework as s.265: s.495(1)(a)/(b), assessed against the s.495(2) public-interest factors. A weapon and/or ongoing risk to the victim strengthens the case for arrest over an appearance notice.",
+      "search_authority": "Search incident to arrest for officer/public safety given a weapon is involved. A warrant (s.487) is required to search a residence/vehicle not incident to the arrest for the weapon.",
+      "seizure_authority": "The weapon itself, clothing, and any object bearing blood/DNA evidence may be seized under s.489. Document chain of custody carefully given the weapon element.",
+      "simple_elements": "This is like regular assault, but either a weapon (or something used like one) was involved, or the person actually got hurt -- like a cut, bruise, or something worse than a tiny scrape.",
+      "simple_arrest": "Because a weapon or an injury is involved, police usually arrest the person instead of just handing them a notice to come to court.",
+      "simple_search": "Police can check the person and the area right around them when arresting, but need a warrant to search a house or car.",
+      "simple_seizure": "The weapon, and anything with blood or marks on it, can be collected and photographed as evidence."
+    },
+    {
+      "id": "aggravated-assault",
+      "name": "Aggravated assault",
+      "statute": "ccc",
+      "section": "268",
+      "classification": "Indictable",
+      "keywords": [
+        "aggravated assault",
+        "wounded",
+        "maimed",
+        "disfigured",
+        "life endangered",
+        "stabbed",
+        "serious injury"
+      ],
+      "elements": [
+        "All elements of assault (s.265), AND",
+        "The assault wounds, maims, disfigures, or endangers the life of the complainant.",
+        "Medical evidence establishing the severity of the injury is central."
+      ],
+      "arrest_authority": "Straight indictable offence — arrest without warrant is clearly available under s.495(1)(a). Given the seriousness, the s.495(2) 'appearance notice instead' analysis rarely favours release without a bail hearing.",
+      "search_authority": "Warrant (s.487) for any scene/residence search beyond what's incident to arrest. Exigent circumstances (s.487.11) may justify entry without a warrant if evidence is at imminent risk of destruction or a victim needs assistance.",
+      "seizure_authority": "Weapon, clothing, and biological evidence seized under s.489; preserve the scene and consider Ident/forensic attendance given the severity.",
+      "simple_elements": "This is a very serious assault where someone got badly hurt -- like a deep wound, a lasting injury, a scar that changes how they look, or their life was put in danger.",
+      "simple_arrest": "This is serious enough that police will almost always arrest the person and bring them to a bail hearing.",
+      "simple_search": "Police need a warrant to search a house, unless there's an emergency -- like helping a victim right away or stopping evidence from being destroyed.",
+      "simple_seizure": "Any weapon and evidence like blood or torn clothing is carefully collected and sent for testing."
+    },
+    {
+      "id": "assault-peace-officer",
+      "name": "Assaulting a peace officer / resisting arrest",
+      "statute": "ccc",
+      "section": "270",
+      "classification": "Hybrid",
+      "keywords": [
+        "assault police",
+        "assault officer",
+        "resist arrest",
+        "resisting",
+        "fought police",
+        "pushed officer",
+        "kicked officer",
+        "obstruct",
+        "punched the officer",
+        "punched officer",
+        "shoved the officer",
+        "shoved officer",
+        "struck the officer",
+        "hit the officer",
+        "fought with police",
+        "fought officers",
+        "kicked the officer",
+        "spat on the officer",
+        "spit on the officer",
+        "struggled with officers",
+        "struggled with police",
+        "swung at the officer",
+        "elbowed the officer",
+        "bit the officer"
+      ],
+      "elements": [
+        "Assault (as in s.265) on a public officer or peace officer engaged in the execution of their duty, or a person assisting them; OR",
+        "Resisting or wilfully obstructing a public officer or peace officer in the lawful execution of their duty.",
+        "The officer must have been acting within the lawful scope of their duty at the time.",
+        "Identify the specific acts of resistance/force distinct from the underlying offence being investigated."
+      ],
+      "arrest_authority": "Hybrid offence — s.495(1)(a)/(b) applies. Given the offence is against police in the course of duty, public-interest grounds under s.495(2) (continuation of the offence, officer/public safety) typically favour arrest.",
+      "search_authority": "Search incident to arrest applies to the person. No independent search power arises from this offence alone.",
+      "seizure_authority": "Any item used against the officer (e.g., thrown object) may be seized under s.489.",
+      "simple_elements": "This means someone hit, pushed, or fought against a police officer (or someone helping the officer) who was doing their job -- or tried to stop the officer from doing it.",
+      "simple_arrest": "Police will usually arrest the person right away because this happened while officers were trying to keep everyone safe.",
+      "simple_search": "Police can search the person when arresting them, but need a warrant to search anything else, like a house.",
+      "simple_seizure": "Anything the person used against the officer, like a thrown object, can be taken as evidence."
+    },
+    {
+      "id": "uttering-threats",
+      "name": "Uttering threats",
+      "statute": "ccc",
+      "section": "264.1",
+      "classification": "Hybrid",
+      "keywords": [
+        "threatened",
+        "threat to kill",
+        "threat to harm",
+        "said he would kill",
+        "said she would hurt",
+        "death threat",
+        "threatening"
+      ],
+      "elements": [
+        "The accused, by any means, knowingly uttered, conveyed, or caused to be received a threat to cause death or bodily harm to any person; to burn/destroy/damage property; or to kill/injure an animal.",
+        "The threat must be assessed objectively — would a reasonable person view the words/conduct as a threat, taking context into account?",
+        "Intent to intimidate or be taken seriously is not required — the offence is complete on the making of the threat.",
+        "Document the exact words used, medium (text/verbal/written), and any corroborating witnesses."
+      ],
+      "arrest_authority": "Hybrid offence — s.495(1)(a)/(b) with s.495(2) analysis. Ongoing risk to the target and likelihood of the accused re-offending or fleeing weigh toward arrest.",
+      "search_authority": "If the threat was made in writing/electronically (text, social media), a production order or warrant may be needed to obtain the record from a third-party service provider — this is not a warrantless search power.",
+      "seizure_authority": "A phone or note containing the threat, if voluntarily produced or in plain view, may be seized under s.489; otherwise a warrant is generally required to search a phone's contents.",
+      "simple_elements": "This means someone said or wrote that they were going to hurt or kill a person, damage or destroy something, or hurt an animal. It's still a crime even if they never actually try to do it -- just seriously saying it is enough.",
+      "simple_arrest": "Police look at how dangerous the threat sounds and whether the person might act on it before deciding to arrest or just have them come to court later.",
+      "simple_search": "If the threat was texted or posted online, police usually need a special court order to get those messages from a phone company or website.",
+      "simple_seizure": "A phone or note with the threat on it can be taken if it's out in the open; otherwise police need a warrant to look through someone's phone."
+    },
+    {
+      "id": "criminal-harassment",
+      "name": "Criminal harassment",
+      "statute": "ccc",
+      "section": "264",
+      "classification": "Hybrid",
+      "keywords": [
+        "stalking",
+        "harassment",
+        "following her",
+        "following him",
+        "repeatedly contacting",
+        "unwanted contact",
+        "watching her house",
+        "criminal harassment"
+      ],
+      "elements": [
+        "Repeated conduct: following, repeated communication, watching a dwelling/workplace, or threatening conduct directed at the complainant or someone known to them.",
+        "The complainant was harassed and, as a result, reasonably feared for their safety or the safety of someone known to them.",
+        "The accused knew the complainant was harassed, or was reckless/wilfully blind to that fact.",
+        "Document the pattern over time — a single incident is generally insufficient; build a timeline."
+      ],
+      "arrest_authority": "Hybrid offence — s.495(1)(a)/(b) with s.495(2) public-interest analysis; ongoing risk of continuation is often central here.",
+      "search_authority": "Warrant/production order typically required to obtain communications records from a third party; no standalone search power from the offence itself.",
+      "seizure_authority": "Notes, gifts, or devices used to facilitate the harassment may be seized under s.489 where lawfully accessed (plain view, consent, or with a warrant).",
+      "simple_elements": "This means someone kept doing things that scared another person, over and over -- like following them, showing up at their home or work, or contacting them again and again after being told to stop -- and it made that person truly afraid.",
+      "simple_arrest": "Police look at how often it happened and how afraid the person is before deciding whether to arrest right away.",
+      "simple_search": "Police usually need a warrant or court order to get text messages, calls, or online messages from a phone company.",
+      "simple_seizure": "Notes, gifts, or a phone used to do the harassing can be taken as evidence if lawfully found."
+    },
+    {
+      "id": "break-enter",
+      "name": "Breaking and entering with intent / committing an offence",
+      "statute": "ccc",
+      "section": "348",
+      "classification": "Indictable (dwelling-house); hybrid otherwise",
+      "keywords": [
+        "break and enter",
+        "broke in",
+        "forced entry",
+        "b&e",
+        "burglary",
+        "broke into house",
+        "broke into the store",
+        "pried the door",
+        "broke a window",
+        "broke the window",
+        "smashed a window",
+        "smashed the window",
+        "forced the door",
+        "forced the back door",
+        "forced open",
+        "kicked in the door",
+        "kicked the door in",
+        "pried open",
+        "climbed through a window",
+        "point of entry",
+        "broke and entered",
+        "unlawful entry",
+        "forced their way in",
+        "forced his way in",
+        "forced her way in",
+        "jimmied the",
+        "cut the screen"
+      ],
+      "elements": [
+        "Breaking (any part, however small, of a barrier — door, window, lock) AND entering a place; OR entering with intent to commit an indictable offence; OR breaking out after committing/attempting an indictable offence inside.",
+        "Intent to commit an indictable offence in the place (can be inferred from the circumstances — s.348(2) presumption).",
+        "'Place' includes a dwelling-house, building/structure, railway vehicle/vessel/aircraft/trailer, or an animal enclosure — classification (dwelling vs other) affects maximum penalty.",
+        "Identify point/method of entry and preserve tool marks/fingerprints/DNA at the point of entry."
+      ],
+      "arrest_authority": "If in relation to a dwelling-house, this is a straight indictable offence — s.495(1)(a) arrest without warrant is clearly available. For other places it is hybrid; apply s.495(2) if considering an appearance notice instead.",
+      "search_authority": "A warrant (s.487) is required to search a suspect's residence/vehicle for stolen property or tools. Search incident to arrest covers the person and immediate area only.",
+      "seizure_authority": "Tools (pry bars, gloves), stolen property, and clothing may be seized under s.489 if found; document continuity from scene to suspect.",
+      "simple_elements": "This means someone broke into a place -- like forcing open a door or window -- either planning to commit a crime once inside, or they actually did commit a crime once they got in, like stealing something.",
+      "simple_arrest": "If it's someone's home, this is serious and police will almost always arrest. For other buildings, they think carefully about whether an arrest is really needed.",
+      "simple_search": "Police need a warrant to search a suspect's house or car for stolen items or tools, unless they see it out in the open or get permission.",
+      "simple_seizure": "Tools like pry bars or gloves, and the stolen items themselves, can be taken as evidence."
+    },
+    {
+      "id": "theft-under",
+      "name": "Theft (property $5,000 or under)",
+      "statute": "ccc",
+      "section": "334",
+      "classification": "Hybrid (summary/hybrid track for theft under)",
+      "keywords": [
+        "theft under",
+        "shoplifting",
+        "stole",
+        "stolen",
+        "took without paying",
+        "shoplift",
+        "petty theft"
+      ],
+      "elements": [
+        "Fraudulently and without colour of right took, or converted to their own use, anything (s.322 defines theft).",
+        "Intent to deprive the owner, temporarily or absolutely, of the property.",
+        "Value of the property stolen is $5,000 or less.",
+        "Identify the property, its owner, and value (receipt/appraisal where possible)."
+      ],
+      "arrest_authority": "Hybrid/lower-level offence — the s.495(2) public-interest test is central: consider whether identity is established, the property has been recovered, and whether an appearance notice/summons under s.496 is sufficient instead of arrest.",
+      "search_authority": "No standalone search power. A warrant is needed to search premises where stolen property may be located, absent consent or plain view.",
+      "seizure_authority": "The stolen item, if recovered, may be seized under s.489 as evidence; ensure it is returned to the rightful owner per s.490 procedures once no longer needed for evidence.",
+      "simple_elements": "This means someone took something that wasn't theirs, without permission, planning to keep it or never give it back -- and it's worth $5,000 or less.",
+      "simple_arrest": "For smaller thefts, police often just take down the person's information and have them come to court later, instead of arresting them.",
+      "simple_search": "Police need a warrant to search someone's home for stolen items, unless it's out in the open or they get permission.",
+      "simple_seizure": "If the stolen item is found, it's taken as evidence and later given back to the real owner."
+    },
+    {
+      "id": "theft-over",
+      "name": "Theft (property over $5,000)",
+      "statute": "ccc",
+      "section": "334",
+      "classification": "Indictable",
+      "keywords": [
+        "theft over",
+        "stole vehicle",
+        "stolen vehicle",
+        "grand theft",
+        "stole a car",
+        "high value theft"
+      ],
+      "elements": [
+        "Same elements as theft (s.322 — fraudulent taking/conversion without colour of right, intent to deprive), AND",
+        "Value of the property exceeds $5,000.",
+        "Establish value with documentation (invoice, appraisal, registration)."
+      ],
+      "arrest_authority": "Straight indictable offence — arrest without warrant under s.495(1)(a) is available; the seriousness generally supports arrest over an appearance notice.",
+      "search_authority": "Warrant (s.487) required to search for the stolen property absent consent, plain view, or exigent circumstances.",
+      "seizure_authority": "Seize the stolen property under s.489 once located; document ownership/value evidence for court.",
+      "simple_elements": "This is the same as regular theft, but the item taken is worth more than $5,000 -- like a car or expensive equipment.",
+      "simple_arrest": "Because it's worth more, police usually take this more seriously and are more likely to arrest.",
+      "simple_search": "A warrant is needed to search for the stolen item unless it's seen out in the open or the owner/suspect agrees to a search.",
+      "simple_seizure": "The stolen item is taken as evidence, along with paperwork showing what it's worth and who owns it."
+    },
+    {
+      "id": "robbery",
+      "name": "Robbery",
+      "statute": "ccc",
+      "section": "344",
+      "classification": "Indictable",
+      "keywords": [
+        "robbery",
+        "robbed",
+        "held up",
+        "stole with force",
+        "stole at gunpoint",
+        "stole at knifepoint",
+        "mugged",
+        "mugging"
+      ],
+      "elements": [
+        "Theft, AND the use of violence or threats of violence to a person or property to extort the property or to prevent/overcome resistance; OR",
+        "Assault with intent to steal.",
+        "If a firearm is used, enhanced minimum penalties apply (s.344(1)(a) / (a.1)).",
+        "Identify weapon (if any), method of force/threat, and property taken."
+      ],
+      "arrest_authority": "Straight indictable offence — s.495(1)(a) arrest without warrant clearly available; given the violence element, a bail hearing (not an appearance notice) is typically appropriate.",
+      "search_authority": "Warrant (s.487) needed for residence/vehicle search; exigent circumstances (s.487.11) may apply if a firearm or victim safety is at immediate risk.",
+      "seizure_authority": "Weapon, disguise, and stolen property may be seized under s.489; preserve for forensic examination.",
+      "simple_elements": "This means someone stole something AND used force or scared someone to make them give it up, or to stop them fighting back -- like grabbing a purse and shoving the owner, or threatening them.",
+      "simple_arrest": "This is serious and can be violent, so police almost always arrest rather than just giving a notice to appear later.",
+      "simple_search": "Police need a warrant for a house or car search unless there's an emergency, like a weapon still being out there.",
+      "simple_seizure": "Any weapon, disguise, or the stolen item can be taken as evidence."
+    },
+    {
+      "id": "mischief",
+      "name": "Mischief",
+      "statute": "ccc",
+      "section": "430",
+      "classification": "Hybrid",
+      "keywords": [
+        "mischief",
+        "vandalism",
+        "graffiti",
+        "damaged property",
+        "broke window",
+        "keyed the car",
+        "spray painted",
+        "smashed"
+      ],
+      "elements": [
+        "Wilfully destroys/damages property; renders it dangerous, useless, inoperative or ineffective; obstructs/interrupts lawful use/enjoyment of property; or obstructs/interferes with a person's lawful use of property.",
+        "Value of the damage affects classification/penalty ($5,000 threshold).",
+        "Document the damage with photos and an estimate of repair/replacement cost."
+      ],
+      "arrest_authority": "Hybrid offence — apply s.495(2): consider whether identity is confirmed and whether a summons/appearance notice (s.496) is adequate instead of arrest.",
+      "search_authority": "No independent search power; a warrant is needed to search for tools/spray paint/evidence at a residence absent consent or plain view.",
+      "seizure_authority": "Tools or materials used (e.g., spray cans, tools) may be seized under s.489 if found.",
+      "simple_elements": "This means someone damaged, destroyed, or messed with someone else's property on purpose -- like breaking a window, spray-painting a wall, or ruining something so it stops working.",
+      "simple_arrest": "For smaller damage, police often just take down the person's details and let them go, with a court date later.",
+      "simple_search": "Police need a warrant to search someone's home for tools or spray cans used, unless they see it out in the open.",
+      "simple_seizure": "Tools used to cause the damage, like spray cans, can be taken as evidence."
+    },
+    {
+      "id": "impaired-driving",
+      "name": "Operation while impaired / over 80 / refuse sample",
+      "statute": "ccc",
+      "section": "320.14",
+      "classification": "Hybrid",
+      "keywords": [
+        "impaired driving",
+        "dui",
+        "drunk driving",
+        "over 80",
+        "refused breath sample",
+        "refused samples",
+        "impaired operation",
+        "drove drunk",
+        "drug impaired",
+        "smells of alcohol",
+        "smell of alcohol",
+        "odour of alcohol",
+        "odor of alcohol",
+        "slurred speech",
+        "failed roadside test",
+        "failed the roadside test",
+        "roadside test",
+        "bloodshot eyes",
+        "glossy eyes",
+        "staggering",
+        "stumbling out of the car",
+        "breath sample",
+        "failed asd",
+        "asd fail",
+        "smelled of liquor",
+        "empty beer cans",
+        "open liquor in the vehicle"
+      ],
+      "elements": [
+        "Operated (or had care/control of) a conveyance while ability to operate was impaired to any degree by alcohol or a drug (or combination); OR",
+        "Operated with a blood alcohol concentration at or over 80 mg/100 mL within 2 hours of operating; OR",
+        "Operated with a blood drug concentration over the regulated limit within 2 hours of operating.",
+        "Approved screening device (ASD) demand and/or standard field sobriety test results, and evaluating officer opinion where applicable.",
+        "Note s.320.15 — failure/refusal to comply with a demand is itself a separate offence."
+      ],
+      "arrest_authority": "Hybrid offence. Arrest without warrant is commonly used where the driver poses an ongoing risk (about to redrive) or identity/evidence preservation (breath/blood sample timing) favours it under s.495(2); many services default to arrest to facilitate breath demands under Part VIII.1.",
+      "search_authority": "No warrant is needed for a roadside ASD demand (a specific statutory power, not a 'search' in the Hunter v Southam sense). A warrant is required to search a vehicle for open alcohol/drugs beyond the impaired-driving investigation itself.",
+      "seizure_authority": "Open liquor containers, drug paraphernalia, or a phone showing pre-driving activity may be seized under s.489 if lawfully observed; the vehicle itself may be subject to impoundment under provincial legislation (separate from CC seizure powers).",
+      "simple_elements": "This means someone was driving (or sitting in control of) a vehicle while they had too much alcohol or drugs in their body to drive safely -- or their blood alcohol was at or over the legal limit.",
+      "simple_arrest": "Police often arrest the driver right away so they can safely do a breath test and make sure the person doesn't drive again that night.",
+      "simple_search": "Police don't need a warrant for a roadside breath test, but they DO need a warrant to search the car for alcohol or drugs beyond that.",
+      "simple_seizure": "Open alcohol containers or drugs seen in the car can be taken; the vehicle itself might be impounded under separate rules."
+    },
+    {
+      "id": "dangerous-operation",
+      "name": "Dangerous operation of a conveyance",
+      "statute": "ccc",
+      "section": "320.13",
+      "classification": "Hybrid",
+      "keywords": [
+        "dangerous driving",
+        "street racing",
+        "reckless driving",
+        "excessive speed",
+        "stunt driving",
+        "dangerous operation"
+      ],
+      "elements": [
+        "Operated a conveyance in a manner that is dangerous to the public, having regard to all the circumstances (nature/condition/use of place, amount of traffic, potential hazards).",
+        "A marked departure from the standard of care a reasonable person would observe (objective mens rea).",
+        "Aggravating factors: bodily harm (s.320.13(2)) or death (s.320.13(3)) elevate the offence significantly.",
+        "Document road/weather conditions, speed, witness observations, and any collision reconstruction."
+      ],
+      "arrest_authority": "Hybrid (aggravated forms with death/bodily harm are straight indictable) — s.495(1)/(2) analysis; risk of re-offending (continued driving) is a relevant public-interest factor.",
+      "search_authority": "No standalone search power; a warrant is required for vehicle data (e.g., event data recorder) beyond plain-view observations, unless exigent circumstances or consent apply.",
+      "seizure_authority": "Vehicle may be seized/impounded (often under provincial highway traffic legislation); event data recorder data may require a warrant/production order to extract.",
+      "simple_elements": "This means someone drove in a way that was truly dangerous to other people -- like extreme speeding or reckless weaving -- not just a small mistake.",
+      "simple_arrest": "How serious it is (especially if someone got hurt) affects whether police arrest right away or issue a ticket/notice instead.",
+      "simple_search": "A warrant is generally needed to pull data from the car's computer (like its speed at the time of a crash), unless there's an emergency.",
+      "simple_seizure": "The vehicle might be impounded, and getting data from its computer usually needs a warrant."
+    },
+    {
+      "id": "possession-stolen-property",
+      "name": "Possession of property obtained by crime",
+      "statute": "ccc",
+      "section": "354",
+      "classification": "Hybrid (indictable if value exceeds $5,000)",
+      "keywords": [
+        "possession of stolen property",
+        "had stolen goods",
+        "stolen property found",
+        "possessed stolen items"
+      ],
+      "elements": [
+        "Possessed property or a thing, knowing that all or part of it was obtained by or derived from the commission of an offence.",
+        "Knowledge can be inferred from circumstances (recently stolen goods, price paid, altered serial numbers).",
+        "Value of the property affects classification (s.355) — over/under $5,000."
+      ],
+      "arrest_authority": "Apply s.495(1)/(2) as with theft — consider whether identity/evidence preservation justifies arrest over a summons.",
+      "search_authority": "Warrant (s.487) generally required to search premises for stolen property; plain view or consent are the common warrantless bases.",
+      "seizure_authority": "Property may be seized under s.489 once identified as stolen; verify ownership via serial number/owner records before release.",
+      "simple_elements": "This means someone had something in their bag, pocket, car, or house that they knew (or really should have known) was stolen by someone else.",
+      "simple_arrest": "Police look at whether they know who the person is and whether the stolen item was recovered before deciding to arrest or issue a notice.",
+      "simple_search": "A warrant is needed to search a house for stolen items unless police see them out in the open.",
+      "simple_seizure": "The item is taken as evidence and checked against its serial number or the real owner's information."
+    },
+    {
+      "id": "fraud",
+      "name": "Fraud",
+      "statute": "ccc",
+      "section": "380",
+      "classification": "Hybrid (indictable if value exceeds $5,000)",
+      "keywords": [
+        "fraud",
+        "scam",
+        "scammed",
+        "deceived",
+        "false pretenses",
+        "credit card fraud",
+        "fraudulent",
+        "forged cheque",
+        "identity fraud"
+      ],
+      "elements": [
+        "By deceit, falsehood, or other fraudulent means, defrauded the public or any person of property, money, or valuable security (or any service).",
+        "Deprivation (actual loss or risk of prejudice to the victim's economic interest) resulting from the dishonest act.",
+        "Value of the subject-matter affects classification ($5,000 threshold).",
+        "Document the paper/digital trail — this is a documentary-evidence-heavy offence."
+      ],
+      "arrest_authority": "Apply s.495(1)/(2) — fraud investigations often proceed by summons/appearance notice once identity is established, given the offence is rarely 'in progress' at time of police contact.",
+      "search_authority": "A warrant (s.487) or production order is almost always required to obtain financial/banking/digital records from third parties — there is no warrantless search power specific to fraud.",
+      "seizure_authority": "Documents, devices, or records may be seized under s.489 if lawfully in the officer's presence; otherwise a warrant/production order is required.",
+      "simple_elements": "This means someone lied or tricked another person (or a company) to take their money, property, or something valuable.",
+      "simple_arrest": "Fraud cases usually take longer to look into, so police often have the person come to court rather than arresting right away.",
+      "simple_search": "Police almost always need a warrant or court order to get bank records, emails, or other documents.",
+      "simple_seizure": "Documents, computers, or phones can be taken as evidence if lawfully in the officer's presence; otherwise a warrant is needed."
+    },
+    {
+      "id": "cdsa-possession",
+      "name": "Possession of a controlled substance",
+      "statute": "cdsa",
+      "section": "4",
+      "classification": "Hybrid (Schedule III–V) / varies by schedule",
+      "keywords": [
+        "possession of drugs",
+        "had drugs on him",
+        "found drugs",
+        "possession of a controlled substance",
+        "had cocaine",
+        "had meth",
+        "had fentanyl",
+        "drug possession"
+      ],
+      "elements": [
+        "Possessed a substance included in Schedule I, II, or III to the CDSA (or, per s.4(2), obtained one without a prescription where required).",
+        "Knowledge and control (actual or constructive possession) of the substance.",
+        "The substance is confirmed as a scheduled drug (field test, then Health Canada/lab analysis).",
+        "Quantity and packaging may be relevant to distinguishing simple possession from possession for the purpose of trafficking."
+      ],
+      "arrest_authority": "CDSA offences use the same CC arrest framework (CDSA s.2 applies CC procedure) — s.495(1)/(2). Simple possession of a small personal-use quantity often does not meet the public-interest threshold for arrest; identity and evidence seizure are usually sufficient grounds for release by appearance notice.",
+      "search_authority": "CDSA s.11 — a warrant is the default requirement to search for controlled substances. Warrantless search may occur under s.11(7) in exigent circumstances (grounds for a s.11 warrant exist but it isn't practicable to obtain one), incident to a lawful arrest, with consent, or if the substance is in plain view.",
+      "seizure_authority": "CDSA s.11(1)(d)/(2) permits seizure of the substance and anything used in connection with the offence during execution of a warrant; s.12 allows use of reasonable force and assistance in exercising these powers.",
+      "simple_elements": "This means someone had illegal drugs on them or nearby, and they knew the drugs were there and that they were illegal.",
+      "simple_arrest": "For a small personal amount, police often just take the drugs and let the person go with a court date, instead of arresting.",
+      "simple_search": "Police need a warrant to search for drugs, unless they see the drugs out in the open, have permission, or it's an emergency.",
+      "simple_seizure": "The drugs themselves, and anything used with them, can be taken and sent for testing."
+    },
+    {
+      "id": "cdsa-pp-traffic",
+      "name": "Possession for the purpose of trafficking",
+      "statute": "cdsa",
+      "section": "5",
+      "classification": "Indictable",
+      "keywords": [
+        "possession for the purpose of trafficking",
+        "pp traffic",
+        "dealer quantity",
+        "drugs packaged for sale",
+        "scales and baggies",
+        "trap house",
+        "stash"
+      ],
+      "elements": [
+        "Possessed a scheduled substance, AND intended to transfer/sell/give/administer to another (the 'purpose' element).",
+        "Purpose is usually inferred circumstantially: quantity beyond personal use, packaging (baggies, scale), cash, tick lists/ledgers, multiple phones, absence of paraphernalia consistent with personal use.",
+        "Expert opinion evidence (drug trafficking expert) is commonly used to establish purpose at trial."
+      ],
+      "arrest_authority": "Straight indictable — s.495(1)(a) arrest without warrant is available; the trafficking indicia (quantity, packaging, cash) generally support arrest given ongoing risk and evidence-preservation concerns.",
+      "search_authority": "CDSA s.11 warrant required for premises/vehicle; s.11(7) exigent-circumstances exception, search incident to arrest, consent, or plain view are the warrantless bases.",
+      "seizure_authority": "Drugs, cash, scales, packaging, phones, and ledgers may be seized under CDSA s.11(1)(d)/(2) as they relate to the offence; document each item's location for the 'purpose' inference.",
+      "simple_elements": "This means someone had drugs, but it looks like they planned to sell or share them with others -- for example, having a lot more than one person would use, plus scales, baggies, or cash.",
+      "simple_arrest": "Because this involves selling drugs, police usually arrest rather than just giving a notice.",
+      "simple_search": "A warrant is needed to search a house or car for drugs and selling equipment, unless it's an emergency, out in the open, or permission is given.",
+      "simple_seizure": "Drugs, money, scales, baggies, and phones can all be taken as evidence."
+    },
+    {
+      "id": "cdsa-trafficking",
+      "name": "Trafficking in a substance",
+      "statute": "cdsa",
+      "section": "5",
+      "classification": "Indictable",
+      "keywords": [
+        "trafficking",
+        "selling drugs",
+        "sold drugs",
+        "drug deal",
+        "dealing drugs",
+        "hand to hand deal",
+        "sold fentanyl",
+        "sold cocaine"
+      ],
+      "elements": [
+        "Manufactured, sold, administered, gave, transferred, transported, sent, or delivered a scheduled substance (or offered to do any of these), per s.5(1)/(2) and the s.2 definition of 'traffic'.",
+        "An 'offer to traffic' alone is sufficient — an actual completed transaction is not required.",
+        "Surveillance evidence (observed hand-to-hand transaction), buy money, and recovered substance from the buyer strengthen the case."
+      ],
+      "arrest_authority": "Straight indictable — s.495(1)(a) applies. Given the offence and flight/evidence-destruction risk, arrest is the norm rather than an appearance notice.",
+      "search_authority": "CDSA s.11 warrant for premises/vehicle; s.11(7) exigent exception, search incident to arrest of the person, plain view, or consent for warrantless search.",
+      "seizure_authority": "The substance, buy money (marked bills), scales, packaging and communication devices may be seized under CDSA s.11(1)(d)/(2).",
+      "simple_elements": "This means someone actually sold, gave, or delivered illegal drugs to someone else -- or even just offered to.",
+      "simple_arrest": "This is serious, so police usually arrest the person rather than letting them go with a notice.",
+      "simple_search": "A warrant is needed to search a house or car, unless it's an emergency, out in the open, or permission is given.",
+      "simple_seizure": "The drugs, any money used in the deal, and phones or scales can all be taken as evidence."
+    },
+    {
+      "id": "cdsa-production",
+      "name": "Production of a substance",
+      "statute": "cdsa",
+      "section": "7",
+      "classification": "Indictable",
+      "keywords": [
+        "grow op",
+        "drug lab",
+        "cooking meth",
+        "producing drugs",
+        "clandestine lab",
+        "cultivation",
+        "production of a controlled substance"
+      ],
+      "elements": [
+        "Produced a substance included in Schedule I, II, III, IV, or V (production includes cultivating, propagating, extracting, or synthesizing) other than as authorized by regulation.",
+        "Evidence of the production process/equipment (chemicals, cultivation equipment, lab apparatus) at the location.",
+        "Officer/public safety is a major concern — clandestine labs can involve toxic or explosive chemicals; specialized clandestine lab teams are typically required."
+      ],
+      "arrest_authority": "Straight indictable — s.495(1)(a) applies; arrest is standard given safety risks and the scale of the offence.",
+      "search_authority": "CDSA s.11 warrant strongly preferred given the complexity/danger; s.11(7) exigent exception exists but production sites often justify obtaining a warrant with specialized entry planning rather than immediate entry, absent an urgent safety concern.",
+      "seizure_authority": "Equipment, precursor chemicals, and the substance itself are seized under CDSA s.11(1)(d)/(2) — typically requires hazmat-trained seizure/disposal procedures, not routine handling.",
+      "simple_elements": "This means someone was making illegal drugs -- like growing plants, running a small lab, or mixing chemicals to create drugs.",
+      "simple_arrest": "This is serious and can be dangerous, so police almost always arrest.",
+      "simple_search": "A warrant is strongly preferred because drug labs can be dangerous -- specially trained teams often need to plan a safe entry.",
+      "simple_seizure": "Equipment, chemicals, and the drugs themselves are taken, usually by specially trained teams because it can be hazardous."
+    }
+  ]
+}

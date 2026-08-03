@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Offence Lookup</title>
+<meta name="theme-color" content="#0b0b0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Offence Lookup">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-title" id="topbarTitle">Offence Lookup</div>
+  </div>
+</header>
+
+<main id="mainScroll">
+
+  <section class="hero" id="heroSection">
+    <h1>What are you dealing with?</h1>
+    <p class="hero-sub">Describe the incident in your own words. This searches the Criminal Code, CDSA and YCJA you loaded, and shows likely offences, elements, and your search / arrest / seizure authority.</p>
+  </section>
+
+  <section class="search-wrap">
+    <div class="search-bar" id="searchBar">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <textarea id="promptInput" rows="1" placeholder="e.g. Suspect broke a window and forced the back door open, stole a TV" autocomplete="off"></textarea>
+      <button id="clearBtn" class="clear-btn" aria-label="Clear" hidden>&times;</button>
+    </div>
+    <button id="searchBtn" class="primary-btn">Search</button>
+
+    <div class="chips" id="chipRow">
+      <button class="chip" data-ex="Suspect broke a window and forced the back door open, took a TV and a laptop">Break &amp; enter</button>
+      <button class="chip" data-ex="During a traffic stop the driver smells of alcohol, slurred speech, failed roadside test">Impaired driving</button>
+      <button class="chip" data-ex="Suspect punched and shoved the officer while being arrested">Assault on officer</button>
+      <button class="chip" data-ex="17 year old found with a small baggie of what looks like cocaine">Youth drug possession</button>
+      <button class="chip" data-ex="Two males observed exchanging cash for small baggies, one had a scale and extra baggies in his pocket">PP trafficking</button>
+      <button class="chip" data-ex="s. 495">Look up section 495</button>
+    </div>
+  </section>
+
+  <section id="resultsSection" class="results" hidden>
+    <div class="results-meta" id="resultsMeta"></div>
+    <div id="offenceCards"></div>
+
+    <div class="general-heading" id="otherSectionsHeading" hidden>Other sections in your PDFs that may apply</div>
+    <p class="other-sections-note" id="otherSectionsNote" hidden>Found by directly comparing your wording against every section of the uploaded Acts (not just the curated offences above) — always read the full section before relying on it.</p>
+    <div id="otherSectionCards"></div>
+
+    <div class="general-heading">General authority — always applies</div>
+    <div id="generalCards"></div>
+  </section>
+
+  <section id="emptyState" class="empty-state">
+    <div class="empty-icon">🔎</div>
+    <p>Type what's happening, or tap an example above, then hit Search.</p>
+  </section>
+
+</main>
+
+<div class="disclaimer-banner" id="disclaimerBanner">
+  <span>⚠️ Training / research aid only — not legal advice. Always verify against the current Act and confirm with your supervisor or Crown before acting.</span>
+</div>
+
+<div class="modal-overlay" id="introOverlay">
+  <div class="modal-card">
+    <div class="modal-icon">📖</div>
+    <h2>Before you start</h2>
+    <p>This app is a <strong>study / research aid</strong> built from statute PDFs you supplied. It is <strong>not legal advice</strong> and must not be relied on as the sole basis for a search, arrest, or seizure.</p>
+    <p>Always confirm current wording of the Act, case law, and force policy, and check with your supervisor or Crown counsel before acting. Legislation changes — verify currency before relying on any section shown here.</p>
+    <button class="primary-btn" id="introOkBtn">I understand — continue</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
